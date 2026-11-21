@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The game: race the tape - PILOT TONE</title>
+<meta name="description" content="You are the pilot tone: a reel racing along a cassette tape. One button jumps. Clear the glitches, ride the splices, and on the 128K ride the carrier through the sync gates, while the border flashes a loading stripe on every beat.">
+<meta property="og:title" content="The game: race the tape - PILOT TONE">
+<meta property="og:description" content="You are the pilot tone: a reel racing along a cassette tape. One button jumps. Clear the glitches, ride the splices, and on the 128K ride the carrier through the sync gates, while the border flashes a loading stripe on every beat.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mikeynma.github.io/pilot-tone/demos/the-game/">
+<meta property="og:image" content="https://mikeynma.github.io/pilot-tone/shots/the-game/loading.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="608">
+<meta property="og:image:height" content="480">
+<meta property="og:image:alt" content="The words PILOT TONE in cyan and yellow above a white cassette labelled GAME BY LAWSYAL, side A, between red and cyan stripes above and blue and yellow stripes below">
+<link rel="canonical" href="https://mikeynma.github.io/pilot-tone/demos/the-game/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mikeynma.github.io/pilot-tone/shots/the-game/loading.png">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="../../favicon-32.png" type="image/png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="preload" href="../../fonts/geist-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../site.css">
+</head>
+<body>
+<div class="tape" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../../" aria-label="PILOT TONE, the front page"><img src="../../icon.png" width="32" height="32" alt=""><span>PILOT TONE</span></a>
+    <nav aria-label="Sections"><a href="#how">How it works</a><a href="#screens">Screens</a><a href="#download">Download</a><a href="../../#demos">The game</a></nav>
+  </div>
+</header>
+
+<main>
+<section class="hero wrap">
+  <div class="hero-text">
+    <p class="badges"><span class="badge m48K">48K</span><span class="badge m128K">128K</span><span class="date">21 November 2026</span></p>
+    <h1 class="title">The game: race the tape</h1>
+    <p class="lead">You are the pilot tone: a reel racing along a cassette tape. One button jumps. Clear the glitches, ride the splices, and on the 128K ride the carrier through the sync gates, while the border flashes a loading stripe on every beat.</p>
+    <p>A one-button runner for the ZX Spectrum, where everything is a cassette tape. The pilot tone is the steady note at the start of every tape; here it is you, a reel racing along the tape at 200 pixels a second. Glitches end a run, splices are blocks to jump or ride, and the levels are the parts of a tape: the <b>pilot</b>, the <b>data</b>, and on the 128K the <b>carrier</b>.</p>
+    <div class="actions"><a class="btn" href="../../files/pilot-tone-128k.tap" download>Download the 128K .tap <small>38 KB</small></a><a class="btn btn-ghost" href="../../files/pilot-tone-48k.tap" download>Download the 48K .tap <small>17 KB</small></a></div>
+  </div>
+  <figure class="hero-shot">
+    <a class="shot" href="../../shots/the-game/loading.png" data-caption="The loading screen: a cassette between the pilot tone's stripes and the data's."><img src="../../shots/the-game/loading.png" width="608" height="480" alt="The words PILOT TONE in cyan and yellow above a white cassette labelled GAME BY LAWSYAL, side A, between red and cyan stripes above and blue and yellow stripes below"></a>
+    <figcaption>The loading screen: a cassette between the pilot tone's stripes and the data's.</figcaption>
+  </figure>
+</section>
+
+<section id="how" class="wrap">
+  <p class="eyebrow">How it works</p>
+  <div class="tech">
+    <div class="tech-text">
+      <h2>The keys</h2>
+      <p><b>48K:</b> SPACE, ENTER or M to jump. That is the whole game.</p>
+<p><b>128K:</b> on the menu, Q and A to choose a level and SPACE to play it; SPACE or ENTER to jump; Q gives up a run, M turns the music on and off. E opens the level editor and D plays the demo.</p>
+      <h2>The 128K version</h2>
+      <p>Three levels, the third riding the carrier through a corridor that follows a wave. Two original AY themes, and a tape sting at the title made from the ROM's own tape timings: a pilot tone, the sync, and a real data block saying its name. A level editor that saves to tape, and a demo that plays itself. Double-buffered, so the play area is taller and nothing tears.</p>
+      <h2>The 48K version</h2>
+      <p>The first two levels on an unexpanded 48K, drawn a row at a time just ahead of the television's beam so nothing tears, with beeper sound and a metronome click.</p>
+      <h2>Credits</h2>
+      <p>Game by Lawsyal.</p>
+      <h2>How it was checked</h2>
+      <p>Every level is proved possible before it is built: a search over the game's exact physics finds a winning run and fails the build on any jump that needs frame-perfect timing. The real Z80 code then plays those runs and is compared with the model tick by tick, the 48K's drawing is timed against the beam, and the tapes are loaded through the ROM.</p>
+    </div>
+    <aside class="card numbers">
+      <h3>The numbers</h3>
+      <dl><dt>Machines</dt><dd>48K and 128K</dd><dt>Levels</dt><dd>2 on the 48K, 3 on the 128K</dd><dt>Speed</dt><dd>25 frames a second, 200 pixels a second</dd><dt>Controls</dt><dd>one button</dd><dt>Music</dt><dd>two AY themes (128K)</dd></dl>
+    </aside>
+  </div>
+</section>
+
+<section id="screens" class="wrap">
+  <p class="eyebrow">Screens</p>
+  <h2>As our emulator draws it</h2>
+  <p class="sub">Full frames, border and all. Click a picture to see it bigger.</p>
+  <div class="gallery">
+    <a class="shot" href="../../shots/the-game/loading.png" data-caption="The loading screen: a cassette between the pilot tone's stripes and the data's."><img src="../../shots/the-game/loading.png" width="608" height="480" loading="lazy" alt="The words PILOT TONE in cyan and yellow above a white cassette labelled GAME BY LAWSYAL, side A, between red and cyan stripes above and blue and yellow stripes below"></a>
+    <a class="shot" href="../../shots/the-game/playing.png" data-caption="Level 1 on the 128K: the reel, a glitch ahead, the tape running underneath."><img src="../../shots/the-game/playing.png" width="608" height="480" loading="lazy" alt="A blue grid over black, a small cyan reel on a red striped tape ribbon with a cyan edge, a red burst of static ahead of it"></a>
+    <a class="shot" href="../../shots/the-game/menu.png" data-caption="The 128K's menu: three levels, unlocked as you clear them, the editor and the demo."><img src="../../shots/the-game/menu.png" width="608" height="480" loading="lazy" alt="PILOT TONE in green, LEVEL 1, LEVEL 2 LOCKED, LEVEL 3 LOCKED, and the keys"></a>
+    <a class="shot" href="../../shots/the-game/carrier.png" data-caption="The carrier: through a sync gate the reel becomes a pulse that climbs while you hold the button and dives when you let go."><img src="../../shots/the-game/carrier.png" width="608" height="480" loading="lazy" alt="A corridor of yellow cassette blocks above and below, a cyan arrow-like pulse rising through it, DEMO - PRESS A KEY at the top"></a>
+    <a class="shot" href="../../shots/the-game/48k.png" data-caption="The 48K game, drawn just ahead of the beam on a machine with one screen."><img src="../../shots/the-game/48k.png" width="608" height="480" loading="lazy" alt="The 48K game: PILOT TONE, LEVEL 1, ATTEMPT 001, a red grid, the reel and two glitches on the tape"></a>
+    <a class="shot" href="../../shots/the-game/editor.png" data-caption="The 128K's level editor: build a level, beat it, save it to tape."><img src="../../shots/the-game/editor.png" width="608" height="480" loading="lazy" alt="A list of the editor's keys: move, cycle the tile, place one, the mode, length, clear, playtest, save and load"></a>
+    <a class="shot" href="../../shots/the-game/end.png" data-caption="The end: the tape has played through."><img src="../../shots/the-game/end.png" width="608" height="480" loading="lazy" alt="CONGRATULATIONS and GAME BY LAWSYAL above a cassette labelled PILOT TONE, its tape wound onto the right reel, on red and cyan stripes"></a>
+  </div>
+</section>
+
+<section id="download" class="wrap">
+  <div class="card download">
+    <div>
+      <p class="eyebrow">Download</p>
+      <h2>Load it yourself</h2>
+      <p>For the 48K and the 128K. A tape for each machine. The 128K tape has three levels, the carrier, the music, a level editor and a demo; the 48K tape has the first two levels. Both load through the ROM, so any emulator will do, even one that loads instantly.</p>
+      <p class="meta"><code>pilot-tone-128k.tap</code>, 38 KB, built 21 November 2026<br><code>pilot-tone-48k.tap</code>, 17 KB, built 21 November 2026</p>
+      <div class="actions"><a class="btn" href="../../files/pilot-tone-128k.tap" download>Download the 128K .tap <small>38 KB</small></a><a class="btn btn-ghost" href="../../files/pilot-tone-48k.tap" download>Download the 48K .tap <small>17 KB</small></a></div>
+    </div>
+    <ol class="steps">
+      <li><b>Pick your machine's tape.</b> The 48K tape for a 48K; the 128K tape for a 128K or +2.</li>
+      <li><b>On a 48K:</b> type <code>LOAD ""</code> and play the tape.</li>
+      <li><b>On a 128K or +2:</b> choose <b>Tape Loader</b> and play the tape. Not 48 BASIC: that locks away the memory the game needs.</li>
+      <li><b>In an emulator:</b> open the <code>.tap</code>. Both tapes load through the ROM, so instant loading is fine.</li>
+    </ol>
+  </div>
+</section>
+
+<nav class="wrap pager" aria-label="Other demos">
+  <a href="../how-to-play/">&larr; How to play: the keys, hints, and a tape inlay</a>
+  <span></span>
+</nav>
+</main>
+
+<footer class="wrap foot">
+  <img src="../../icon.png" width="24" height="24" alt="">
+  <div>
+    <p>PILOT TONE is a game by Lawsyal for the 48K and 128K ZX Spectrum, written in Z80 assembly with our own assembler and emulator. From the maker of <a href="https://mikeynma.github.io/">games for the ZX Spectrum Next</a>, <a href="https://mikeynma.github.io/borders-and-loaders/">Borders &amp; Loaders</a> (how a tape's pilot tone and border stripes work) and the <a href="https://mikeynma.github.io/spectrum-sound-lab/">Spectrum Sound Lab</a>.</p>
+    <p class="small">The game, its pictures and music are original. Text in Geist, under the SIL Open Font License.</p>
+  </div>
+</footer>
+<dialog class="lightbox" aria-label="Screenshot">
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <button class="lb-btn lb-prev" type="button" aria-label="Previous picture">&lsaquo;</button>
+  <button class="lb-btn lb-next" type="button" aria-label="Next picture">&rsaquo;</button>
+  <button class="lb-btn lb-close" type="button" autofocus aria-label="Close">&times;</button>
+</dialog>
+<script src="../../site.js"></script>
+</body>
+</html>
