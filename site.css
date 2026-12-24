@@ -175,3 +175,22 @@ main > section { padding: 76px 0 0; }
 .hubbar a:hover { color: var(--fg); text-decoration: underline; }
 @media print { .hubbar { display: none; } }
 .tape + .hubbar { padding-top: 6px; }
+
+/* PILOT TONE's result page (r/), from sitegen/share.js */
+[hidden] { display: none !important; }
+.result { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; padding-top: 52px; }
+.result > * { min-width: 0; }
+.result-none { grid-template-columns: minmax(0, 620px); }
+.result .title { font: 900 clamp(2rem, 6vw, 3.2rem)/1.1 Geist, system-ui, sans-serif; text-transform: uppercase; letter-spacing: 0.03em; color: var(--cyan); text-shadow: 4px 4px 0 var(--blue); margin: 6px 0 14px; }
+.result-name { font: 900 1.2rem/1.2 Geist, system-ui, sans-serif; letter-spacing: 0.3em; color: var(--heading); margin-bottom: 18px; }
+.result-count { display: flex; align-items: baseline; gap: 14px; margin: 0 0 18px; padding: 14px 18px 12px; background: var(--card); border: 1px solid var(--border); border-left: 9px solid #d70000; font: 700 1.1rem/1 Geist, system-ui, sans-serif; color: var(--muted); }
+.result-count b { font: 900 clamp(3.4rem, 16vw, 5.4rem)/1 Geist, system-ui, sans-serif; color: var(--yellow); letter-spacing: -0.01em; }
+.result .actions { margin: 22px 0 6px; }
+.result button.btn { cursor: pointer; }
+.result-pic img { display: block; width: 100%; image-rendering: pixelated; border: 1px solid var(--border); }
+.said { min-height: 1.6em; color: var(--yellow); margin: 10px 0; }
+.field { font: 600 1.05rem/1 ui-monospace, monospace; min-height: 44px; padding: 8px 12px; width: 100%; max-width: 420px; color: var(--fg); background: var(--card-hi); border: 1px solid var(--muted); border-radius: var(--radius); margin-bottom: 12px; }
+.type { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 18px 0 0; }
+.type label { width: 100%; font-weight: 700; color: var(--heading); }
+.type .field { width: 9.5em; margin: 0; letter-spacing: 0.1em; }
+@media (max-width: 760px) { .result { grid-template-columns: minmax(0, 1fr); gap: 32px; padding-top: 28px; } }

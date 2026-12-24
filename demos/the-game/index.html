@@ -41,7 +41,7 @@
     <h1 class="title">The game: race the tape</h1>
     <p class="lead">You are the pilot tone: a reel racing along a cassette tape. One button jumps. Clear the glitches, ride the splices, and on the 128K ride the carrier through the sync gates, while the border flashes a loading stripe on every beat.</p>
     <p>A one-button runner for the ZX Spectrum, where everything is a cassette tape. The pilot tone is the steady note at the start of every tape; here it is you, a reel racing along the tape at 200 pixels a second. Glitches end a run, splices are blocks to jump or ride, and the levels are the parts of a tape: the <b>pilot</b>, the <b>data</b>, and on the 128K the <b>carrier</b>.</p>
-    <div class="actions"><a class="btn" href="../../files/pilot-tone-128k.tap" download>Download the 128K .tap <small>38 KB</small></a><a class="btn btn-ghost" href="../../files/pilot-tone-48k.tap" download>Download the 48K .tap <small>17 KB</small></a></div>
+    <div class="actions"><a class="btn" href="../../files/pilot-tone-128k.tap" download>Download the 128K .tap <small>39 KB</small></a><a class="btn btn-ghost" href="../../files/pilot-tone-48k.tap" download>Download the 48K .tap <small>18 KB</small></a></div>
   </div>
   <figure class="hero-shot">
     <a class="shot" href="../../shots/the-game/loading.png" data-caption="The loading screen: a cassette between the pilot tone's stripes and the data's."><img src="../../shots/the-game/loading.png" width="608" height="480" alt="The words PILOT TONE in cyan and yellow above a white cassette labelled GAME BY LAWSYAL, side A, between red and cyan stripes above and blue and yellow stripes below"></a>
@@ -56,6 +56,10 @@
       <h2>The keys</h2>
       <p><b>48K:</b> SPACE, ENTER or M to jump. That is the whole game.</p>
 <p><b>128K:</b> on the menu, Q and A to choose a level and SPACE to play it; SPACE or ENTER to jump; Q gives up a run, M turns the music on and off. E opens the level editor and D plays the demo.</p>
+<p><b>Both:</b> S, after clearing a level, shows a QR code of the result.</p>
+      <h2>Share a result with a phone</h2>
+      <p>Clear a level and press S. The Spectrum works out a QR code for itself, in under a second, and draws it: scan it and your phone opens <a href="../../r/#4204272">a page showing the level and how many attempts it took</a>, ready to share. No phone to hand? The same link is printed underneath, to type.</p>
+<p>The result is in the link and nowhere else: this site does not receive it or keep it, and there is no league table. It is for fun: the two check digits catch a typing slip, not a fib.</p>
       <h2>The 128K version</h2>
       <p>Three levels, the third riding the carrier through a corridor that follows a wave. Two original AY themes, and a tape sting at the title made from the ROM's own tape timings: a pilot tone, the sync, and a real data block saying its name. A level editor that saves to tape, and a demo that plays itself. Double-buffered, so the play area is taller and nothing tears.</p>
       <h2>The 48K version</h2>
@@ -63,11 +67,11 @@
       <h2>Credits</h2>
       <p>Game by Lawsyal.</p>
       <h2>How it was checked</h2>
-      <p>Every level is proved possible before it is built: a search over the game's exact physics finds a winning run and fails the build on any jump that needs frame-perfect timing. The real Z80 code then plays those runs and is compared with the model tick by tick, the 48K's drawing is timed against the beam, and the tapes are loaded through the ROM.</p>
+      <p>Every level is proved possible before it is built: a search over the game's exact physics finds a winning run and fails the build on any jump that needs frame-perfect timing. The real Z80 code then plays those runs and is compared with the model tick by tick, the 48K's drawing is timed against the beam, and the tapes are loaded through the ROM. All of that is in emulators: nobody has tried these tapes on a real Spectrum yet.</p>
     </div>
     <aside class="card numbers">
       <h3>The numbers</h3>
-      <dl><dt>Machines</dt><dd>48K and 128K</dd><dt>Levels</dt><dd>2 on the 48K, 3 on the 128K</dd><dt>Speed</dt><dd>25 frames a second, 200 pixels a second</dd><dt>Controls</dt><dd>one button</dd><dt>Music</dt><dd>two AY themes (128K)</dd></dl>
+      <dl><dt>Machines</dt><dd>48K and 128K</dd><dt>QR code</dt><dd>made on the Spectrum in 0.2 s, drawn in 0.4</dd><dt>Levels</dt><dd>2 on the 48K, 3 on the 128K</dd><dt>Speed</dt><dd>25 frames a second, 200 pixels a second; the 128K's third level is slower</dd><dt>Controls</dt><dd>one button</dd><dt>Music</dt><dd>two AY themes (128K)</dd></dl>
     </aside>
   </div>
 </section>
@@ -82,6 +86,7 @@
     <a class="shot" href="../../shots/the-game/menu.png" data-caption="The 128K's menu: three levels, unlocked as you clear them, the editor and the demo."><img src="../../shots/the-game/menu.png" width="608" height="480" loading="lazy" alt="PILOT TONE in green, LEVEL 1, LEVEL 2 LOCKED, LEVEL 3 LOCKED, and the keys"></a>
     <a class="shot" href="../../shots/the-game/carrier.png" data-caption="The carrier: through a sync gate the reel becomes a pulse that climbs while you hold the button and dives when you let go."><img src="../../shots/the-game/carrier.png" width="608" height="480" loading="lazy" alt="A corridor of yellow cassette blocks above and below, a cyan arrow-like pulse rising through it, DEMO - PRESS A KEY at the top"></a>
     <a class="shot" href="../../shots/the-game/48k.png" data-caption="The 48K game, drawn just ahead of the beam on a machine with one screen."><img src="../../shots/the-game/48k.png" width="608" height="480" loading="lazy" alt="The 48K game: PILOT TONE, LEVEL 1, ATTEMPT 001, a red grid, the reel and two glitches on the tape"></a>
+    <a class="shot" href="../../shots/the-game/share.png" data-caption="Press S after clearing a level: the Spectrum draws a QR code, and a phone opens a page showing the result."><img src="../../shots/the-game/share.png" width="608" height="480" loading="lazy" alt="A QR code in black on white, and beside it PILOT TONE, LEVEL 2 CLEARED, ATTEMPT 042, SCAN IT TO SHARE; under it the same link to type"></a>
     <a class="shot" href="../../shots/the-game/editor.png" data-caption="The 128K's level editor: build a level, beat it, save it to tape."><img src="../../shots/the-game/editor.png" width="608" height="480" loading="lazy" alt="A list of the editor's keys: move, cycle the tile, place one, the mode, length, clear, playtest, save and load"></a>
     <a class="shot" href="../../shots/the-game/end.png" data-caption="The end: the tape has played through."><img src="../../shots/the-game/end.png" width="608" height="480" loading="lazy" alt="CONGRATULATIONS and GAME BY LAWSYAL above a cassette labelled PILOT TONE, its tape wound onto the right reel, on red and cyan stripes"></a>
   </div>
@@ -93,8 +98,8 @@
       <p class="eyebrow">Download</p>
       <h2>Load it yourself</h2>
       <p>For the 48K and the 128K. A tape for each machine. The 128K tape has three levels, the carrier, the music, a level editor and a demo; the 48K tape has the first two levels. Both load through the ROM, so any emulator will do, even one that loads instantly.</p>
-      <p class="meta"><code>pilot-tone-128k.tap</code>, 38 KB, built 21 November 2026<br><code>pilot-tone-48k.tap</code>, 17 KB, built 21 November 2026</p>
-      <div class="actions"><a class="btn" href="../../files/pilot-tone-128k.tap" download>Download the 128K .tap <small>38 KB</small></a><a class="btn btn-ghost" href="../../files/pilot-tone-48k.tap" download>Download the 48K .tap <small>17 KB</small></a></div>
+      <p class="meta"><code>pilot-tone-128k.tap</code>, 39 KB, built 24 December 2026<br><code>pilot-tone-48k.tap</code>, 18 KB, built 24 December 2026</p>
+      <div class="actions"><a class="btn" href="../../files/pilot-tone-128k.tap" download>Download the 128K .tap <small>39 KB</small></a><a class="btn btn-ghost" href="../../files/pilot-tone-48k.tap" download>Download the 48K .tap <small>18 KB</small></a></div>
     </div>
     <ol class="steps">
       <li><b>Pick your machine's tape.</b> The 48K tape for a 48K; the 128K tape for a 128K or +2.</li>
